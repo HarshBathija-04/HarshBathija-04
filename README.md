@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=800&color=FF3B4A&center=true&vCenter=true&width=720&lines=%3E+10+agents+assembling+profile...;%3E+AI+engineer+who+ships+the+whole+stack.;%3E+Shipping+LLM+features+%40+Mangal+Electricals.;%3E+Profile+built+%E2%9C%93" alt="10 agents assembling profile. AI engineer who ships the whole stack." />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=800&color=FF3B4A&center=true&vCenter=true&width=720&lines=%3E+10+agents+assembling+profile...;%3E+AI+engineer+who+ships+the+whole+stack.;%3E+Shipping+LLM+features+%40+Mangal+Electrical+Industries.;%3E+Profile+built+%E2%9C%93" alt="10 agents assembling profile. AI engineer who ships the whole stack." />
 
 **I build AI-powered products and the full-stack software around them, from the model to the interface.**
 
@@ -21,12 +21,12 @@
 
 ```yaml
 role:      AI Engineer
-now:       AI & Data Analyst Trainee
-           @ Mangal Electricals Limited
+now:       AI Trainee @ Mangal Electrical
+           Industries Limited
 base:      Jaipur, Rajasthan, India
 degree:    B.Tech CSE - AI & ML (with IBM)
            JECRC University, 2022 - 2026
-gpa:       8.21 / 10
+gpa:       8.06 / 10
 ```
 
 </td>
@@ -34,7 +34,8 @@ gpa:       8.21 / 10
 
 | | Proof |
 |:---:|---|
-| **2nd** | of 250 teams · Smart India Hackathon 2024 (team lead) |
+| **Top 500** | of 100,000+ · Scaler x Wispr Flow Hackathon 2026 (Grand Finalist) |
+| **2nd** | of 250 teams · Smart India Hackathon 2024 internal round (team lead) |
 | **Top 10** | of 150 teams · Smart India Hackathon 2023 (captain) |
 | **2×** | Top Performer of the Month, in two internships |
 | **360%** | membership growth, IAESTE LC JECRC |
@@ -50,19 +51,21 @@ gpa:       8.21 / 10
 
 | Role | Why I fit | Matching stack |
 |---|---|---|
-| **🤖 AI Engineer** | Already doing the work: prototyping AI-driven solutions and shipping LLM-based features into internal tools at Mangal Electricals. Real-time sign language recognition (2nd of 250 at SIH 2024), DCGAN research presented at I-LIPS 2025, a 5-model ML ensemble behind a Flask API. | `LLMs` `Python` `Deep Learning` `OpenCV` `Data Preprocessing` `Model Evaluation` `scikit-learn` |
-| **🧱 Full Stack Engineer** | Ships complete products solo. Arise OS: one Express API serving a Next.js web app and a Flutter mobile app, live on Vercel. Breathe ESG: multi-tenant Django platform, 9 apps, Docker. React / Node / MySQL client work at iVeda. | `Next.js` `React` `TypeScript` `Node.js` `Django` `PostgreSQL` `Supabase` `Flutter` |
-| **🧭 Project Lead** | Captained hackathon teams two years running. Grew IAESTE LC JECRC membership 360% while coordinating 7 departmental heads. Designed API payload schemas with cross-functional teams and owned technical documentation at iVeda. | `Agile` `SDLC` `Stakeholder Management` `Documentation` `Team Leadership` |
+| **AI Engineer** | Already doing the work: building an in-house ERP with LLM and vision-model features at Mangal Electrical Industries. FormSaathi, a voice form-filling extension (Grand Finalist, Scaler x Wispr Flow 2026), real-time sign language recognition (runner-up of 250, SIH 2024 internal round), DCGAN research presented at I-LIPS 2025, a 5-model ML ensemble behind a Flask API. | `LLMs` `Vision Models` `Python` `Deep Learning` `OpenCV` `Data Preprocessing` `Model Evaluation` `scikit-learn` |
+| **Full Stack Engineer** | Ships complete products. In-house ERP at Mangal Electrical Industries: four portals on Express, Next.js, and PostgreSQL. Arise OS, built solo: one Express API serving a Next.js web app and a Flutter mobile app, live on Vercel. Breathe ESG: multi-tenant Django platform, 9 apps, Docker. React / Node / MySQL client work at iVeda. | `Next.js` `React` `TypeScript` `Node.js` `Django` `PostgreSQL` `Supabase` `Flutter` |
+| **Project Lead** | Captained hackathon teams two years running. Grew IAESTE LC JECRC membership 360% while coordinating 7 departmental heads. Owned client requirements end to end and documented the API payload schemas at iVeda. | `Agile` `SDLC` `Stakeholder Management` `Documentation` `Team Leadership` |
 
 ## ▍ Selected work
 
 | | Project | Problem → Build | Stack |
 |:---:|---|---|---|
-| ⚔️ | **[Arise OS](https://github.com/HarshBathija-04/ARISE-OS)** <br/><sub>FLAGSHIP · [Live demo](https://arise-os-five.vercel.app/)</sub> | Habits, to-dos, and planners live in silos with no motivation loop → a real-life RPG system. One canonical Express backend owns XP, quests, and streaks for both web and mobile clients, secured by Supabase JWTs. | `Next.js` `Flutter` `Express` `Supabase` `TypeScript` |
-| 🤟 | **[Indian Sign Language Translator](https://github.com/HarshBathija-04/ISL-Converter)** <br/><sub>SIH 2024 · 2nd of 250</sub> | ISL users lack on-demand interpreters → real-time computer-vision pipeline translating gestures to text. Led the team and built the recognition model. | `Python` `Deep Learning` `Computer Vision` |
-| 🌱 | **[Breathe ESG](https://github.com/HarshBathija-04/Breathe-ESG)** | Fragmented SAP, utility, and travel emissions data → multi-tenant ingestion, normalization, analyst review, and an immutable audit trail. | `Django 5` `DRF` `PostgreSQL` `React 19` `Docker` |
-| 🌿 | **[AyuAahar](https://github.com/HarshBathija-04/AyuAdhar)** | No unified tool for Ayurvedic diet planning → AI diet plans from Prakriti and Dosha, nutrient analysis, patient tracking, PDF reports. | `Flask` `PostgreSQL` `React` `TypeScript` |
-| 🩺 | **[Breast Cancer Predictor](https://github.com/HarshBathija-04/Breast-Cancer-Predictor-Backend)** | A single classifier is unreliable on clinical data → Flask prediction API backed by a 5-model ensemble (LR, RF, KNN, SVC, XGBoost). | `Python` `Flask` `scikit-learn` `XGBoost` |
+| 01 | **[Arise OS](https://github.com/HarshBathija-04/ARISE-OS)** <br/><sub>FLAGSHIP · [Live demo](https://arise-os-web.vercel.app/)</sub> | Habits, to-dos, and planners live in silos with no motivation loop → a real-life RPG system. One canonical Express backend owns XP, quests, and streaks for both web and mobile clients, secured by Supabase JWTs. | `Next.js` `Flutter` `Express` `Supabase` `TypeScript` |
+| 02 | **[FormSaathi](https://github.com/HarshBathija-04/FormSaathi)** <br/><sub>Scaler x Wispr Flow Finale · [Live demo](https://formsaathi-api.onrender.com/) · [Video](https://youtu.be/MeehTBBJ8y4)</sub> | Online forms shut out people who can't type or read English comfortably → co-built a Chrome extension that fills any form by voice in Hindi, English, and Hinglish, and submits only after a spoken "yes". OTPs, passwords, and card numbers never reach the AI. | `Chrome Extension` `Node.js` `Web Speech API` `Groq` |
+| 03 | **[Trustle](https://github.com/Aaditya-Mittal/Trustle)** <br/><sub>PayPal AI Hackathon · [Live demo](https://trustle-ji66.onrender.com/)</sub> | Donors can't see where their money goes → co-built a platform where PayPal holds donations and organizers are paid only after an AI bill checker scores the receipt. Every rupee sits on a public ledger. | `Next.js` `Express` `Prisma` `PostgreSQL` `PayPal APIs` `Groq` |
+| 04 | **[Indian Sign Language Translator](https://github.com/HarshBathija-04/ISL-Converter)** <br/><sub>SIH 2024 internal round · 2nd of 250</sub> | ISL users lack on-demand interpreters → real-time computer-vision pipeline translating gestures to text. Led the team and built the recognition model. | `Python` `TensorFlow` `Keras` `OpenCV` |
+| 05 | **[Breathe ESG](https://github.com/HarshBathija-04/Breathe-ESG)** | Fragmented SAP, utility, and travel emissions data → multi-tenant ingestion, normalization, analyst review, and an immutable audit trail. | `Django 5` `DRF` `PostgreSQL` `React 19` `Docker` |
+| 06 | **[AyuAahar](https://github.com/HarshBathija-04/AyuAdhar)** <br/><sub>[Live demo](https://ayu-adhar.vercel.app/)</sub> | No unified tool for Ayurvedic diet planning → AI diet plans from Prakriti and Dosha, nutrient analysis, patient tracking, PDF reports. | `Flask` `PostgreSQL` `React` `TypeScript` |
+| 07 | **[Breast Cancer Predictor](https://github.com/HarshBathija-04/Breast-Cancer-Predictor-Backend)** | A single classifier is unreliable on clinical data → Flask prediction API backed by a 5-model ensemble (LR, RF, KNN, SVC, XGBoost). | `Python` `Flask` `scikit-learn` `XGBoost` |
 
 <sub>Full case studies (problem, build, architecture, impact) are on the [portfolio](https://harshbathija.vercel.app/#projects).</sub>
 
@@ -70,10 +73,10 @@ gpa:       8.21 / 10
 
 | When | Role | Where | Result |
 |---|---|---|---|
-| `Aug 2026 - now` | **AI & Data Analyst Trainee** · full-time | Mangal Electricals Limited | Prototyping AI-driven solutions in Python and integrating LLM-based features into internal tools; preprocessing data and benchmarking models against production requirements |
-| `Jan - Jun 2026` | **Software Developer Intern** | iVeda Solutions | 🏆 Top Performer · React, Node.js, MySQL client apps; 20+ production issues fixed in Agile sprints |
-| `Oct 2025 - Jan 2026` | **Business Development Executive** | InternsVeda | 🏆 Top Performer · automated CRM data tracking workflows and coordinated across departments |
-| `Sep 2024 - Sep 2025` | **Head of IT & DA and Head of HRA** | IAESTE LC JECRC | 🏆 360% membership growth · built the official website end to end |
+| `Aug 2026 - now` | **AI Trainee** · full-time | Mangal Electrical Industries Limited | Building the in-house ERP (CRM, Design, Production, and Management portals) and its LLM and vision-model features; benchmarking models against production requirements |
+| `Jan - Jun 2026` | **Software Engineer Intern** | iVeda Solutions | Top Performer · React, Node.js, MySQL modules and client websites; 20+ production defects resolved in Agile sprints |
+| `Oct 2025 - Jan 2026` | **Business Development Executive** | InternsVeda | Top Performer · consultative selling; automated CRM data tracking and follow-ups |
+| `Sep 2024 - Sep 2025` | **Head of IT & DA and Head of HRA** | IAESTE LC JECRC | 360% membership growth · built the official website end to end |
 
 ## ▍ Ask the agent
 
@@ -82,19 +85,19 @@ gpa:       8.21 / 10
 <details>
 <summary><b>Give me the 10-second pitch</b></summary>
 <br/>
-AI Engineer who ships full stack. Prototyping AI solutions and LLM-based features at Mangal Electricals today; before that, shipped React/Node client apps at iVeda Solutions as Top Performer. Led a team to 2nd of 250 at Smart India Hackathon 2024.
+AI Engineer who ships full stack. Building Mangal Electrical Industries' in-house ERP with LLM features today; before that, shipped React/Node client apps at iVeda Solutions as Top Performer. Led a team to runner-up of 250 in the Smart India Hackathon 2024 internal round.
 </details>
 
 <details>
 <summary><b>What AI work has Harsh done?</b></summary>
 <br/>
-LLM-based features and model benchmarking at Mangal Electricals, a real-time sign language translator (deep learning + OpenCV), DCGAN research presented at I-LIPS 2025, and a 5-model ML ensemble behind a Flask API.
+LLM and vision-model features in the ERP at Mangal Electrical Industries, FormSaathi (voice form filling), Trustle's AI bill checks, a real-time sign language translator (deep learning + OpenCV), DCGAN research presented at I-LIPS 2025, and a 5-model ML ensemble behind a Flask API.
 </details>
 
 <details>
 <summary><b>How does Harsh work in a team?</b></summary>
 <br/>
-Captained hackathon teams two years running, grew IAESTE LC JECRC's membership 360% while coordinating 7 departments, and owned stakeholder reporting at iVeda. Comfortable as the person who writes the code and the person who runs the meeting.
+Captained hackathon teams two years running, grew IAESTE LC JECRC's membership 360% while coordinating 7 departments, and owned client requirements end to end at iVeda. Comfortable as the person who writes the code and the person who runs the meeting.
 </details>
 
 <details>
